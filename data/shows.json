@@ -1,19 +1,7 @@
 {
-  "checked_at": "2026-12-02T16:45:55+00:00",
+  "checked_at": "2026-12-03T20:59:11+00:00",
   "source": "https://mycompprep.com/competition-calendar/",
   "shows": [
-    {
-      "key": "74ce41b3678f2ee6",
-      "listing": "3 Oct | Victorian State Titles Encore Events Centre, Hoppers Crossing, Melbourne | VIC | ICN",
-      "date": "2026-10-03",
-      "date_label": "3 Oct",
-      "name": "Victorian State Titles",
-      "venue": "Encore Events Centre, Hoppers Crossing, Melbourne",
-      "state": "VIC",
-      "federation": "ICN",
-      "first_seen": "2026-10-30",
-      "listed": true
-    },
     {
       "key": "91aad448f59260a3",
       "listing": "04 Oct | SA State Titles Norwood Concert Hall, Adelaide | SA | ICN",
@@ -237,6 +225,18 @@
       "date_label": "26 Sep",
       "name": "Southern Cross",
       "venue": "Mercure Convention Centre Ballarat, Ballarat",
+      "state": "VIC",
+      "federation": "ICN",
+      "first_seen": "2026-10-30",
+      "listed": true
+    },
+    {
+      "key": "74ce41b3678f2ee6",
+      "listing": "3 Oct | Victorian State Titles Encore Events Centre, Hoppers Crossing, Melbourne | VIC | ICN",
+      "date": "2027-10-03",
+      "date_label": "3 Oct",
+      "name": "Victorian State Titles",
+      "venue": "Encore Events Centre, Hoppers Crossing, Melbourne",
       "state": "VIC",
       "federation": "ICN",
       "first_seen": "2026-10-30",
