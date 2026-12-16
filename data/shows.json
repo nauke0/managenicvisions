@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T09:28:49+00:00",
+  "checked_at": "2026-12-16T09:29:13+00:00",
   "source": "https://mycompprep.com/competition-calendar/",
   "shows": [
     {
@@ -108,7 +108,7 @@
       "state": "VIC",
       "federation": "ANB",
       "first_seen": "2026-12-01",
-      "listed": true
+      "listed": false
     },
     {
       "key": "0e523ed997da668f",
@@ -133,6 +133,18 @@
       "federation": "ANB",
       "first_seen": "2026-10-30",
       "listed": false
+    },
+    {
+      "key": "32d0988d9b258de7",
+      "listing": "15 May | Victoria State Pro Qualifier Venue TBC | VIC | ANB",
+      "date": "2027-05-15",
+      "date_label": "15 May",
+      "name": "Victoria State Pro Qualifier",
+      "venue": "Venue TBC",
+      "state": "VIC",
+      "federation": "ANB",
+      "first_seen": "2026-12-16",
+      "listed": true
     },
     {
       "key": "89b07ecaa42c976a",
@@ -242,9 +254,5 @@
       "first_seen": "2026-10-30",
       "listed": true
     }
-  ],
-  "last_error": {
-    "at": "2026-12-15T15:23:02+00:00",
-    "message": "The page loaded but no show listings were found in it."
-  }
+  ]
 }
