@@ -254,5 +254,9 @@
       "first_seen": "2026-10-30",
       "listed": true
     }
-  ]
+  ],
+  "last_error": {
+    "at": "2026-12-28T00:58:52+00:00",
+    "message": "The page loaded but no show listings were found in it."
+  }
 }
